@@ -1,0 +1,2 @@
+Im Samara >>about.txt
+echo Im learning web development
